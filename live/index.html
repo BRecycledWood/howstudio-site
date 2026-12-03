@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOWstud.io | Creative Digital Studio</title>
+<meta name="description" content="HOWstud.io is a creative digital studio building practical technology and better ways of working: websites, software, and automation for businesses ready to move forward.">
+<link rel="canonical" href="https://howstud.io">
+<meta property="og:title" content="HOWstud.io | Creative Digital Studio">
+<meta property="og:description" content="HOWstud.io is a creative digital studio building practical technology and better ways of working: websites, software, and automation for businesses ready to move forward.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HOWstud.io">
+<meta property="og:url" content="https://howstud.io">
+<meta property="og:image" content="https://howstud.io/og-image-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HOWstud.io | Creative Digital Studio">
+<meta name="twitter:description" content="HOWstud.io is a creative digital studio building practical technology and better ways of working: websites, software, and automation for businesses ready to move forward.">
+<meta name="twitter:image" content="https://howstud.io/og-image-v2.png">
+<meta name="theme-color" content="#202124">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.hw{container-type:inline-size;background:#F5F1E9;color:#202124;font-family:'Inter Tight','Inter',system-ui,sans-serif;font-size:17px;-webkit-font-smoothing:antialiased;line-height:1.55}
+.hw *,.hw *::before,.hw *::after{box-sizing:border-box}
+.hw h1,.hw h2,.hw h3{font-family:'Inter Tight','Inter',system-ui,sans-serif;margin:0;font-weight:500;letter-spacing:-0.04em;line-height:1}
+.hw p{margin:0}
+.hw a{color:inherit}
+.hw :focus-visible{outline:2px solid #202124;outline-offset:3px;border-radius:4px}
+.hw .dk :focus-visible,.hw .dk:focus-visible{outline-color:#F5F1E9}
+.mono{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:12.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;line-height:1.4}
+.px{padding-left:clamp(20px,4cqw,56px);padding-right:clamp(20px,4cqw,56px)}
+.hdr{position:sticky;top:0;z-index:20;background:#202124;color:#F5F1E9;border-bottom:1px solid rgba(245,241,233,0.14)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.wm{font-size:23px;font-weight:400;letter-spacing:-0.04em;color:#F5F1E9;text-decoration:none;white-space:nowrap}
+.wm img{display:block;height:58px;width:auto}
+.flogo{display:block;height:clamp(56px,6cqw,84px);width:auto}
+.bar-r{display:flex;align-items:center;gap:12px}
+.nav-d{display:flex;align-items:center;gap:clamp(20px,2.6cqw,40px)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;color:#C9C4B9;font-weight:500;font-size:15.5px;text-decoration:none;border-bottom:2px solid transparent;padding-top:2px}
+.lnk:hover{color:#F5F1E9}
+.lnk[aria-current="page"]{color:#F5F1E9;border-bottom-color:#F05A28}
+.mbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid rgba(245,241,233,0.3);border-radius:8px;background:transparent;color:#F5F1E9;cursor:pointer}
+.mpanel{display:flex;flex-direction:column;padding:4px clamp(20px,4cqw,56px) 20px;background:#202124;border-top:1px solid rgba(245,241,233,0.14)}
+.mlnk{display:flex;align-items:baseline;gap:14px;min-height:60px;padding-top:14px;font-size:28px;font-weight:500;letter-spacing:-0.03em;color:#F5F1E9;text-decoration:none;border-bottom:1px solid rgba(245,241,233,0.12)}
+.mlnk:last-child{border-bottom:0}
+.mlnk .mono{color:#B9B3A8;font-size:12px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;background:#F05A28;color:#202124;font-family:inherit;font-weight:600;font-size:16.5px;line-height:1.2;text-decoration:none;border:0;border-radius:8px;cursor:pointer}
+.cta:hover{background:#F7704A}
+.cta-o{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px rgba(245,241,233,0.45)}
+.cta-o:hover{background:rgba(245,241,233,0.08)}
+.flnk{display:inline-flex;align-items:center;min-height:40px;color:#E7E1D4;font-size:16px;text-decoration:none}
+.flnk:hover{color:#F05A28}
+@media (max-width:820px){.fbot{justify-content:center!important;text-align:center}.fbot p{justify-content:center;text-align:center}}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5cqw,88px)}
+.hero2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5cqw,88px);row-gap:0;align-items:start}
+.hero2>.hl{display:contents}
+.h-a{grid-column:1;grid-row:1}
+.h-b{grid-column:1;grid-row:2}
+.h-f{grid-column:2;grid-row:1;align-self:center}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(245,241,233,0.14)}
+.trio>div{padding:clamp(18px,2cqw,28px) 0;display:flex;align-items:baseline;gap:14px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(245,241,233,0.18);border:1px solid rgba(245,241,233,0.18)}
+.cell{background:#202124;color:#F5F1E9;padding:clamp(22px,2.4cqw,36px);min-height:clamp(300px,25cqw,380px);display:flex;flex-direction:column;justify-content:flex-start;gap:36px}
+.cell:hover{background:#2B2C31}
+.cell:hover .bar-a{width:100%}
+.bar-a{display:block;height:2px;width:28px;background:#F05A28;margin-bottom:22px}
+@media (prefers-reduced-motion:no-preference){
+.cta,.lnk,.cell,.flnk{transition:background-color .2s ease,color .2s ease}
+.bar-a{transition:width .35s ease}
+.rise{animation:rise .8s ease both}
+.rise2{animation:rise .8s .14s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@container (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:900px){.hero2{grid-template-columns:minmax(0,1fr)}.h-f{grid-column:1;grid-row:3;align-self:start;margin-top:clamp(32px,6cqw,48px)!important}}
+@container (max-width:820px){.nav-d{display:none}.mbtn{display:inline-flex}.wm{font-size:21px}.wm img{height:44px}.cta-h{padding:0 14px;font-size:15px;min-height:44px}.split{grid-template-columns:minmax(0,1fr)}.trio{grid-template-columns:minmax(0,1fr)}.trio>div{padding:14px 0;border-bottom:1px solid rgba(245,241,233,0.1)}.trio>div:last-child{border-bottom:0}.cell{min-height:0}}
+@container (max-width:640px){.g4{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:520px){.cta-x{display:none}.cta-h{padding:0 16px!important}}
+.itr{white-space:nowrap}
+@container (max-width:520px){.itr{display:block}}
+.tagline{font-size:clamp(26px,3.6cqw,54px);letter-spacing:-0.035em;font-weight:500;line-height:1.2;text-align:center}
+.tagline .t1{color:#8F8A80}.tagline .t2{color:#F5F1E9}.tagline .t3{color:#F05A28}
+.hx .pc,.hx .gl,.hx .sq{transform-box:fill-box;transform-origin:center}
+.hx .lab{font-family:'Inter Tight','Inter',system-ui,sans-serif}
+.hx .pc,.hx .gl{animation:hxland 3.4s cubic-bezier(.22,.7,.2,1) both}
+.hx .lab{animation:hxlab 3.4s ease both}
+.hx .sp{animation:hxdraw 3.4s ease both}
+.hx .sq{animation:hxpop 3.4s ease both}
+@keyframes hxland{0%{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--r))}10%,30%{opacity:.9;transform:translate(var(--tx),var(--ty)) rotate(var(--r))}65%,100%{opacity:1;transform:none}}
+@keyframes hxlab{0%,62%{opacity:0}80%,100%{opacity:1}}
+@keyframes hxdraw{0%,28%{stroke-dashoffset:220}58%,100%{stroke-dashoffset:0}}
+@keyframes hxpop{0%,58%{opacity:0;transform:scale(.3)}72%,100%{opacity:1;transform:none}}
+.hx .bb{transform-box:fill-box;transform-origin:center bottom}
+.hx .br,.hx .pd{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+.hx .rc{animation:hxrow 12s infinite backwards}
+.hx .rc1{animation-delay:3.4s}.hx .rc2{animation-delay:7.4s}.hx .rc3{animation-delay:11.4s}
+.hx .pd{animation:hxdot 12s 3.4s infinite backwards}
+.hx .bb{animation:hxbar 12s calc(3.4s + var(--i)*.12s) infinite}
+.hx .br{animation:hxbrace 12s 7.4s infinite}
+.hx .tt{animation:hxtrack 12s 11.4s infinite backwards}
+.hx .tk{animation:hxknob 12s 11.4s infinite backwards}
+}
+@keyframes hxrow{0%{stroke:#F5F1E9;stroke-opacity:.3;fill:#2B2C31}3%,30%{stroke:#F05A28;stroke-opacity:1;fill:#34353B}34%,100%{stroke:#F5F1E9;stroke-opacity:.3;fill:#2B2C31}}
+@keyframes hxdot{0%{opacity:0;transform:translateY(0)}3%{opacity:1}27%{opacity:1;transform:translateY(0)}33%{transform:translateY(110px)}60%{transform:translateY(110px)}66%{transform:translateY(220px)}93%{opacity:1;transform:translateY(220px)}97%,100%{opacity:0;transform:translateY(220px)}}
+@keyframes hxbar{0%{transform:scaleY(.25)}12%,100%{transform:scaleY(1)}}
+@keyframes hxbrace{0%{fill:#B9B3A8;transform:scale(1)}4%,30%{fill:#F05A28;transform:scale(1.15)}36%,100%{fill:#B9B3A8;transform:scale(1)}}
+@keyframes hxtrack{0%{stroke:#B9B3A8}8%,100%{stroke:#F05A28}}
+@keyframes hxknob{0%{transform:translateX(-16px)}8%,100%{transform:translateX(0)}}
+.kick{margin-top:18px;font-size:15.5px;font-weight:600;color:#F5F1E9;letter-spacing:-0.01em}
+.ci{display:block}
+.cell:hover .w1 rect,.cell:hover .w2 rect,.cell:hover .w3 rect{transform-box:fill-box;transform-origin:left center}
+.cell:hover .t1,.cell:hover .t2,.cell:hover .t3,.cell:hover .t4,.cell:hover .mg,.cell:hover .spk{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+.cell:hover .w1 rect{animation:cw 1s ease both}.cell:hover .w2 rect{animation:cw 1s .18s ease both}.cell:hover .w3 rect{animation:cw 1s .36s ease both}
+@keyframes cw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.cell:hover .t1{animation:ct1 .9s cubic-bezier(.22,.7,.2,1) both}.cell:hover .t2{animation:ct2 .9s cubic-bezier(.22,.7,.2,1) both}.cell:hover .t3{animation:ct3 .9s cubic-bezier(.22,.7,.2,1) both}.cell:hover .t4{animation:ct4 .9s cubic-bezier(.22,.7,.2,1) both}
+@keyframes ct1{from{transform:translate(18px,10px) rotate(-12deg)}to{transform:none}}
+@keyframes ct2{from{transform:translate(-14px,22px) rotate(10deg)}to{transform:none}}
+@keyframes ct3{from{transform:translate(16px,-14px) rotate(8deg)}to{transform:none}}
+@keyframes ct4{from{transform:translate(-20px,-8px) rotate(-9deg)}to{transform:none}}
+.cell:hover .arc{stroke-dasharray:100;animation:carc 1s ease both}
+@keyframes carc{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.cell:hover .spk{animation:cspk 1s ease both}
+@keyframes cspk{0%,55%{opacity:0;transform:scale(.4)}80%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:none}}
+.cell:hover .mg{animation:cmg 1s cubic-bezier(.22,.7,.2,1) both}
+@keyframes cmg{from{transform:translate(-8px,12px)}to{transform:none}}
+}
+@media (prefers-reduced-motion:no-preference){
+.wm img{transition:transform .35s ease,filter .35s ease;animation:sealin 1.8s ease .2s both}
+.wm:hover img{transform:scale(1.06);filter:brightness(1.15)}
+@keyframes sealin{0%{opacity:.35;filter:brightness(.7) saturate(.6);transform:scale(.94)}55%{opacity:1;filter:brightness(1.3) saturate(1.2);transform:scale(1.04)}100%{opacity:1;filter:none;transform:none}}
+}
+
+.dc-if{display:contents}.dc-if[hidden]{display:none}
+[hidden]{display:none!important}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "HOWstud.io", "url": "https://howstud.io/", "email": "hello@howstud.io", "foundingDate": "2022", "description": "HOWstud.io is a creative digital studio building practical technology and better ways of working: websites, software, and automation for businesses ready to move forward.", "logo": "https://howstud.io/icon-192.png", "image": "https://howstud.io/og-image-v2.png", "address": {"@type": "PostalAddress", "addressLocality": "Jersey City", "addressRegion": "NJ", "addressCountry": "US"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Websites"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Software"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digital Growth"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Launch Sprint"}}]}</script>
+<script src="/config.js?v=e9998675" defer></script>
+<script src="/site.js?v=d40c15fa" defer></script>
+</head>
+<body>
+<div class="hw" style="width:100%">
+
+<header class="hdr dk">
+<div class="bar px">
+<a class="wm" href="/" aria-label="HOWstud.io, home"><img src="/img/logo.png" alt="HOWstud.io"></a>
+<nav class="nav-d" aria-label="Primary">
+<a class="lnk" href="/" aria-current="page">Home</a>
+<a class="lnk" href="/work">Work</a>
+<a class="lnk" href="/capabilities">Capabilities</a>
+<a class="lnk" href="/the-how">The HOW</a>
+<a class="lnk" href="/contact">Contact</a>
+</nav>
+<div class="bar-r">
+<a class="cta cta-h" href="/start-a-project" aria-label="Start a Project" style="white-space:nowrap"><span>Start<span class="cta-x"> a Project</span></span></a>
+<button id="mbtn" class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#F5F1E9" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
+</button>
+</div>
+</div>
+<nav id="mnav" hidden class="mpanel" aria-label="Mobile">
+<a class="mlnk" href="/" aria-current="page">Home</a>
+<a class="mlnk" href="/work">Work</a>
+<a class="mlnk" href="/capabilities">Capabilities</a>
+<a class="mlnk" href="/the-how">The HOW</a>
+<a class="mlnk" href="/contact">Contact</a>
+<a class="cta" href="/start-a-project" style="margin-top:18px;width:100%">Start a Project</a>
+</nav>
+</header>
+
+<main>
+
+<section class="dk" style="position:relative;overflow:hidden;background:#202124;color:#F5F1E9">
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;bottom:0;background-image:linear-gradient(rgba(245,241,233,0.055) 1px,transparent 1px),linear-gradient(90deg,rgba(245,241,233,0.055) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 95%);mask-image:linear-gradient(180deg,#000 30%,transparent 95%)"></div>
+<div class="px" style="position:relative;padding-top:clamp(44px,6.4cqw,96px)">
+<p class="mono rise" style="display:flex;align-items:center;gap:12px;color:#B9B3A8"><span aria-hidden="true" style="display:inline-block;width:8px;height:8px;background:#F05A28"></span>HOWstud.io · Creative Digital Studio</p>
+<div class="hero2" style="margin-top:clamp(28px,3.6cqw,52px)">
+<div class="hl">
+<h1 class="rise h-a" style="font-size:clamp(44px,7.4cqw,112px);letter-spacing:-0.045em;line-height:0.99">Your business has outgrown the way <span class="itr">it runs.</span><span style="display:block;color:#F05A28;margin-top:0.12em">Let’s fix that.</span></h1>
+<div class="h-b">
+<p class="rise2" style="margin-top:clamp(26px,3cqw,40px);font-size:clamp(19px,1.7cqw,23px);line-height:1.45;color:#D9D4C9;max-width:34ch">We design and build websites, software, and smarter ways of working for businesses ready to move forward.</p>
+<div class="rise2" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px;font-size:clamp(19px,1.7cqw,23px);max-width:34ch">
+<a class="cta" href="/start-a-project">Start a Project<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#202124" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5"></path></svg></a>
+<a class="cta cta-o" href="/work">Explore Our Work</a>
+</div>
+</div>
+</div>
+
+<figure class="rise2 h-f hx" style="margin:0;width:100%;max-width:560px;margin-left:auto">
+<svg viewBox="0 0 560 380" width="560" height="380" role="img" aria-label="Scattered pieces connect and settle into one working system labeled Websites, Software, and Automation." style="display:block;width:100%;height:auto">
+<path class="sp" d="M36 76V296" fill="none" stroke="#F05A28" stroke-width="2" stroke-dasharray="220"></path>
+<g class="sq"><rect x="30.5" y="70.5" width="11" height="11" rx="2" fill="#F05A28"></rect></g>
+<g class="sq"><rect x="30.5" y="180.5" width="11" height="11" rx="2" fill="#F05A28"></rect></g>
+<g class="sq"><rect x="30.5" y="290.5" width="11" height="11" rx="2" fill="#F05A28"></rect></g>
+<circle class="pd" cx="36" cy="76" r="5" fill="#F5F1E9" opacity="0"></circle>
+<g class="pc" style="--tx:-44px;--ty:-22px;--r:-9deg">
+<rect class="rc rc1" x="70" y="40" width="470" height="72" rx="12" fill="#2B2C31" stroke="#F5F1E9" stroke-opacity="0.3"></rect>
+<text class="lab" x="96" y="85" font-size="26" font-weight="500" fill="#F5F1E9" letter-spacing="-0.5">Websites</text>
+</g>
+<g class="pc" style="--tx:38px;--ty:30px;--r:7deg">
+<rect class="rc rc2" x="70" y="150" width="470" height="72" rx="12" fill="#2B2C31" stroke="#F5F1E9" stroke-opacity="0.3"></rect>
+<text class="lab" x="96" y="195" font-size="26" font-weight="500" fill="#F5F1E9" letter-spacing="-0.5">Software</text>
+</g>
+<g class="pc" style="--tx:-30px;--ty:-70px;--r:5deg">
+<rect class="rc rc3" x="70" y="260" width="470" height="72" rx="12" fill="#2B2C31" stroke="#F5F1E9" stroke-opacity="0.3"></rect>
+<text class="lab" x="96" y="305" font-size="26" font-weight="500" fill="#F5F1E9" letter-spacing="-0.5">Automation</text>
+</g>
+<g class="gl" style="--tx:-330px;--ty:-70px;--r:-18deg">
+<rect class="bb" style="--i:0" x="486" y="76" width="4" height="9" fill="#B9B3A8"></rect>
+<rect class="bb" style="--i:1" x="493" y="71" width="4" height="14" fill="#B9B3A8"></rect>
+<rect class="bb" style="--i:2" x="500" y="74" width="4" height="11" fill="#B9B3A8"></rect>
+<rect class="bb" style="--i:3" x="507" y="67" width="4" height="18" fill="#B9B3A8"></rect>
+<rect class="bb" style="--i:4" x="514" y="63" width="4" height="22" fill="#F05A28"></rect>
+</g>
+<g class="gl" style="--tx:-360px;--ty:96px;--r:14deg">
+<text class="br" x="512" y="196" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="24" font-weight="500" fill="#B9B3A8">&#123; &#125;</text>
+</g>
+<g class="gl" style="--tx:-320px;--ty:-150px;--r:-12deg">
+<rect class="tt" x="478" y="286" width="36" height="20" rx="10" fill="none" stroke="#B9B3A8" stroke-width="1.5"></rect>
+<circle class="tk" cx="504" cy="296" r="6.5" fill="#F05A28"></circle>
+</g>
+</svg>
+</figure>
+</div>
+
+<div style="margin-top:clamp(40px,6cqw,88px);padding-bottom:clamp(40px,6cqw,88px)">
+<p class="tagline"><span class="t1">Less friction.</span> <span class="t2">Better systems.</span> <span class="t3">More room to grow.</span></p>
+</div>
+</div>
+</section>
+
+<section class="px" style="padding-top: clamp(56px,9cqw,128px); padding-bottom: clamp(56px,9cqw,128px); position: relative">
+<div class="split" style="align-items:center;max-width:1120px;margin-left:auto;margin-right:auto">
+<div>
+<h2 style="font-size:clamp(36px,5.4cqw,82px);letter-spacing:-0.045em;line-height:1">Built for the work behind the work.</h2>
+</div>
+<div style="display:grid;gap:22px;max-width:50ch;font-size:clamp(18px,1.5cqw,21px);color:#3F3D3A">
+<p>Every business has moving parts. Customers, people, processes, technology, and about seventeen things that should have been fixed yesterday.</p>
+<p>We bring creative thinking and technical execution together to make those pieces work better.</p>
+<p><span style="display:block">Sometimes that means a better website.</span><span style="display:block;margin-top:14px">Sometimes it’s custom software.</span><span style="display:block;margin-top:14px">Sometimes it’s connecting the tools you already use so<br>your team can stop doing the same work twice.</span></p>
+
+</div>
+</div>
+<p style="margin-top:clamp(36px,5cqw,72px);font-size:clamp(20px,2.6cqw,38px);font-weight:500;letter-spacing:-0.035em;line-height:1.1;color:#202124;text-align:center;white-space:nowrap">Not just another subscription.<br><span style="display:inline-block;margin-top:0.18em;background:linear-gradient(#F05A28,#F05A28) left bottom/100% 3px no-repeat;padding-bottom:5px">The right solution.</span></p>
+</section>
+
+<section class="px" style="padding-bottom: clamp(56px,9cqw,128px); position: relative">
+<div class="g4">
+<article class="cell">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<svg class="ci" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#F5F1E9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="52" height="44" rx="5"></rect><path d="M6 20h52"></path><circle cx="12" cy="15" r="1.2" fill="#F5F1E9" stroke="none"></circle><circle cx="17" cy="15" r="1.2" fill="#F5F1E9" stroke="none"></circle><g class="w1"><rect x="12" y="27" width="40" height="5" rx="1.5" fill="#F05A28" stroke="none"></rect></g><g class="w2"><rect x="12" y="36" width="28" height="3.5" rx="1.5" fill="#F5F1E9" stroke="none" opacity=".55"></rect></g><g class="w3"><rect x="12" y="43" width="34" height="3.5" rx="1.5" fill="#F5F1E9" stroke="none" opacity=".55"></rect></g></svg>
+</div>
+<div>
+<span class="bar-a" aria-hidden="true"></span>
+<h3 style="font-size:clamp(24px,2.1cqw,31px);letter-spacing:-0.035em;line-height:1.08">Websites that work harder.</h3>
+<p style="margin-top:14px;font-size:16.5px;color:#D9D4C9">Thoughtful, high-performing websites that do more than look good. They attract attention, build trust, and turn visitors into opportunities.</p>
+<p class="kick">From brochure to front door.</p>
+</div>
+</article>
+<article class="cell">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<svg class="ci" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#F5F1E9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="t1"><rect x="8" y="8" width="21" height="21" rx="3.5"></rect></g><g class="t2"><rect x="35" y="8" width="21" height="21" rx="3.5" stroke="#F05A28"></rect></g><g class="t3"><rect x="8" y="35" width="21" height="21" rx="3.5"></rect></g><g class="t4"><rect x="35" y="35" width="21" height="21" rx="3.5"></rect></g></svg>
+</div>
+<div>
+<span class="bar-a" aria-hidden="true"></span>
+<h3 style="font-size:clamp(24px,2.1cqw,31px);letter-spacing:-0.035em;line-height:1.08">Software that fits your business.</h3>
+<p style="margin-top:14px;font-size:16.5px;color:#D9D4C9">Custom applications, dashboards, client portals, and operational tools designed around how your business actually works.</p>
+<p class="kick">Built around how you work, not the other way around.</p>
+</div>
+</article>
+<article class="cell">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<svg class="ci" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#F5F1E9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="44" r="5.5"></circle><circle cx="52" cy="20" r="5.5"></circle><path class="arc" d="M17 41C26 38 26 24 47 22" pathLength="100" stroke="#F05A28"></path><path class="spk" d="M32 24l-3.5 7h6l-3.5 7" stroke="#F05A28"></path></svg>
+</div>
+<div>
+<span class="bar-a" aria-hidden="true"></span>
+<h3 style="font-size:clamp(24px,2.1cqw,31px);letter-spacing:-0.035em;line-height:1.08">Less busywork. More progress.</h3>
+<p style="margin-top:14px;font-size:16.5px;color:#D9D4C9">Smart workflows, integrations, and practical automation that reduce repetitive tasks and keep things moving.</p>
+<p class="kick">The tedious stuff, handled.</p>
+</div>
+</article>
+<article class="cell">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<svg class="ci" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#F5F1E9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 14c-5.5 0-10 4.2-10 9.5C34 31 44 42 44 42s10-11 10-18.5C54 18.200 49.500 14 44 14z"></path><circle cx="44" cy="23.500" r="3.300" fill="#F05A28" stroke="none"></circle><g class="mg"><circle cx="21" cy="40" r="10"></circle><path d="M28.500 47.500L37 56"></path></g></svg>
+</div>
+<div>
+<span class="bar-a" aria-hidden="true"></span>
+<h3 style="font-size:clamp(24px,2.1cqw,31px);letter-spacing:-0.035em;line-height:1.08">Get found. Get chosen. Grow.</h3>
+<p style="margin-top:14px;font-size:16.5px;color:#D9D4C9">Digital visibility, local search, and ongoing improvements that help the right customers discover your business.</p>
+<p class="kick">Be the one they call.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section class="px dk" style="padding-top:clamp(56px,9cqw,128px);padding-bottom:clamp(56px,9cqw,128px);background:#202124;color:#F5F1E9">
+<p style="max-width:20ch;font-size:clamp(32px,5cqw,76px);font-weight:500;letter-spacing:-0.045em;line-height:1.03"><span style="color:#B9B3A8">Everything starts with one question:</span> How does this help <span style="background:linear-gradient(#F05A28,#F05A28) left bottom/100% 3px no-repeat;padding-bottom:4px">real people?</span></p>
+<a href="/the-how" style="display:flex;width:fit-content;margin-left:auto;margin-right:auto;justify-content:center;align-items:center;gap:8px;min-height:44px;margin-top:clamp(18px,2.4cqw,32px);font-weight:600;font-size:16.5px;color:#F5F1E9;text-decoration:underline;text-decoration-color:#F05A28;text-decoration-thickness:2px;text-underline-offset:5px">See how we think<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#F5F1E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5"></path></svg></a>
+</section>
+
+<section style="background:#F5F1E9;color:#202124">
+<div class="px" style="padding-top: clamp(56px,9cqw,128px); padding-bottom: clamp(48px,7cqw,104px); position: relative">
+<h2 style="font-size: clamp(24px,6.55cqw,140px); letter-spacing: -0.05em; line-height: 0.98; white-space: nowrap; text-align: center">Good ideas deserve to get <span style="color:#F05A28">built.</span></h2>
+<div class="split" style="margin-top:clamp(28px,4cqw,56px);align-items:start">
+<p style="font-size:clamp(18px,1.6cqw,22px);color:#3F3D3A;max-width:38ch;margin-left:auto;margin-right:auto;text-align:center">You don’t need to arrive with a technical specification or know exactly what software you need. Bring us the problem, the opportunity, or even the idea you’ve been sitting on.</p>
+<div style="display:grid;gap:22px;justify-items:center;text-align:center">
+<p style="font-size:clamp(26px,2.6cqw,38px);font-weight:500;letter-spacing:-0.035em;line-height:1.1"><span style="color:#5E5A55">Bring us your what-ifs.</span><br>We’ll figure out the HOW.</p>
+<a class="cta" href="/start-a-project">Let’s Talk About It<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#202124" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5"></path></svg></a>
+
+</div>
+</div>
+<p style="text-align:center;margin-top:clamp(28px,4cqw,56px);font-size:16.5px;color:#5E5A55">Have a clearly scoped project? <a href="/start-a-project" style="color:#202124;text-decoration:underline;text-decoration-color:#F05A28;text-decoration-thickness:2px;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px">Ask about a Launch Sprint.</a></p>
+</div>
+
+<footer class="px dk" style="background:#202124;color:#F5F1E9;border-top:1px solid rgba(245,241,233,0.14);padding-top:clamp(36px,5cqw,72px);padding-bottom:28px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(18px,3cqw,32px)">
+<a class="flnk" href="/">Home</a>
+<a class="flnk" href="/work">Work</a>
+<a class="flnk" href="/capabilities">Capabilities</a>
+<a class="flnk" href="/the-how">The HOW</a>
+<a class="flnk" href="/contact">Contact</a>
+</nav>
+<div style="margin-top:clamp(20px,2.6cqw,32px);text-align:center">
+<img class="flogo" src="/img/logo.png" alt="HOWstud.io" style="margin-left:auto;margin-right:auto">
+<p style="margin-top:18px;font-size:19px">Built for the work behind the work.</p>
+<p style="margin-top:8px;font-size:16.5px;color:#B9B3A8">Creative thinking. Practical technology. Better ways of working.</p>
+</div>
+</div>
+<div class="mono fbot" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(32px,4.4cqw,56px);padding-top:20px;border-top:1px solid rgba(245,241,233,0.14);color:#B9B3A8;font-size:11.5px">
+<p>© 2026 HOWstud.io. All rights reserved.</p>
+<p style="display:flex;flex-wrap:wrap;gap:0 18px"><a href="tel:+16464705610" style="display:inline-flex;align-items:center;min-height:44px">(646) 470-5610</a><a href="mailto:hello@howstud.io" style="display:inline-flex;align-items:center;min-height:44px;text-transform:none">hello@howstud.io</a><a href="/privacy" style="display:inline-flex;align-items:center;min-height:44px">Privacy Policy</a><a href="/terms" style="display:inline-flex;align-items:center;min-height:44px">Terms</a></p>
+</div>
+</footer>
+</section>
+
+</main>
+
+</div>
+</body>
+</html>

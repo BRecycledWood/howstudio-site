@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Analytics | HOWstud.io</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#202124;--card:#2a2b2e;--line:#3a3b3f;--tx:#F5F1E9;--mut:#8F8A80;--or:#F05A28}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 'Inter Tight',system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:28px;letter-spacing:-.03em;margin:0}h1 span{color:var(--or)}
+h2{font-size:13px;font-family:'JetBrains Mono',monospace;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;font-weight:400;margin:36px 0 12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ctl{display:flex;gap:8px;flex-wrap:wrap}
+button,select,input{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+button{cursor:pointer}button.on{border-color:var(--or);color:var(--or)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.k b{display:block;font-size:34px;letter-spacing:-.03em;font-weight:500}.k small{color:var(--mut);font-family:'JetBrains Mono',monospace;font-size:12px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font:400 12px 'JetBrains Mono',monospace;text-transform:uppercase}tr:last-child td{border-bottom:0}
+tr.s{cursor:pointer}tr.s:hover td{background:#303135}
+.tag{display:inline-block;background:rgba(240,90,40,.15);color:var(--or);padding:1px 8px;border-radius:99px;font:500 12px 'JetBrains Mono',monospace}
+.j{color:var(--mut);font-size:13px}.j div{padding:3px 0}.ev{color:var(--or)}
+.in{flex:1;min-width:160px}.cp{padding:4px 10px;font-size:13px}.msg{color:var(--mut);font-size:13px;min-height:20px;margin-top:8px;word-break:break-all}.lbl{color:var(--tx);margin-left:8px}
+.bar{height:6px;background:var(--line);border-radius:3px;width:80px;display:inline-block;vertical-align:middle}.bar i{display:block;height:100%;background:var(--or);border-radius:3px}
+#login{max-width:340px;margin:18vh auto;text-align:center}#login input{width:100%;margin:16px 0 8px}#login button{width:100%;background:var(--or);border-color:var(--or);color:#202124;font-weight:600}
+.err{color:#FF9E96;min-height:20px}.empty{color:var(--mut);padding:24px;text-align:center}
+@media(max-width:640px){th:nth-child(n+5),td:nth-child(n+5){display:none}}
+</style></head><body>
+<div id="login"><h1>HOW<span>.</span>analytics</h1><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><button id="go">Open</button><div class="err" id="err"></div></div>
+<div class="wrap" id="app" hidden>
+<div class="top"><h1>Site <span>analytics</span></h1><div class="ctl" id="range"></div></div>
+<div class="kpis" id="kpis"></div>
+<h2>Visits per day</h2><div class="k" id="chart"></div>
+<h2>Visitors</h2>
+<div class="ctl" style="margin-bottom:10px"><button id="fAll" class="on">Everyone</button><button id="fTag">Tagged links only</button><button id="fBot">Show bots</button><input id="q" placeholder="Search tag, page, source"></div>
+<table id="sess"></table>
+<h2>Tagged links</h2>
+<div class="k"><small>Create a link and remember who it is for</small>
+<div class="ctl" style="margin-top:10px"><input id="nt" placeholder="Tag, e.g. jAl" maxlength="40" style="width:140px"><input id="nl" class="in" placeholder="Who it is for, e.g. John (Acme)" maxlength="80"><button id="nr" title="Random tag">Random</button><button id="ns">Save &amp; copy link</button></div>
+<div class="msg" id="nm"></div></div>
+<table id="tags" style="margin-top:12px"></table>
+<h2>Pages</h2><table id="pages"></table>
+<h2>Where visitors came from</h2><table id="src"></table>
+<h2>Visitor locations</h2><table id="places"></table>
+</div>
+<script>
+var ENDPOINT='https://ndaafuxllqkrklfiqwea.supabase.co/functions/v1/howstudio-report';
+var BASE='https://howstud.io/?r=';
+var key=sessionStorage.getItem('how_dash')||'',days=30,tagOnly=false,showBots=false,data=null;
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function dur(s){s=Math.round(s||0);return s<60?s+'s':Math.floor(s/60)+'m '+(s%60)+'s'}
+function et(t){return new Date(t).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
+function load(){
+  $('err').textContent='';
+  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:key,days:days})})
+  .then(function(r){if(r.status===401){throw new Error('auth')}return r.json()})
+  .then(function(j){data=j.report;sessionStorage.setItem('how_dash',key);$('login').hidden=true;$('app').hidden=false;draw()})
+  .catch(function(e){sessionStorage.removeItem('how_dash');$('app').hidden=true;$('login').hidden=false;$('err').textContent=e.message==='auth'?'Wrong password.':'Could not load. Try again.'});
+}
+function draw(){
+  var t=data.totals;
+  $('kpis').innerHTML=[['Visits',t.sessions],['Page views',t.pageviews],['Avg. time on site',dur(t.avg_secs)],['Tagged-link visits',t.tagged],['Bots filtered out',t.bots||0]].map(function(k){return '<div class="k"><small>'+k[0]+'</small><b>'+k[1]+'</b></div>'}).join('');
+  var map={};data.daily.forEach(function(x){map[x.day]=x.sessions});
+  var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),list=[],i;
+  for(i=days-1;i>=0;i--){var dt=new Date(today+'T12:00:00Z');dt.setUTCDate(dt.getUTCDate()-i);var ky=dt.toISOString().slice(0,10);list.push({day:ky,n:map[ky]||0})}
+  var max=Math.max.apply(null,list.map(function(x){return x.n}).concat([1]));
+  var step=days<=14?1:(days<=30?5:10);
+  $('chart').innerHTML='<div style="display:flex;align-items:flex-end;gap:'+(days>30?2:6)+'px;height:170px">'+list.map(function(x,i){
+    var lab=(days<=14||i%step===0||i===list.length-1)?x.day.slice(5):'';
+    return '<div title="'+x.day+': '+x.n+'" style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><small style="color:#8F8A80;font-size:11px;height:16px">'+(x.n||'')+'</small><div style="width:100%;max-width:44px;height:'+(x.n?Math.max(6,x.n/max*110):2)+'px;background:'+(x.n?'#F05A28':'#3a3b3f')+';border-radius:3px"></div><small style="color:#8F8A80;font-size:10px;height:16px;white-space:nowrap;margin-top:4px">'+lab+'</small></div>'}).join('')+'</div>';
+  var q=$('q').value.toLowerCase();
+  var rows=data.sessions.filter(function(s){return(showBots||!s.bot)&&(!tagOnly||s.tag)&&(!q||JSON.stringify([s.tag,(data.labels||{})[s.tag],s.ref,s.journey.map(function(j){return j.path})]).toLowerCase().indexOf(q)>-1)});
+  $('sess').innerHTML='<tr><th>When (ET)</th><th>Who</th><th>Type</th><th>Time</th><th>Pages</th><th>Device</th><th>Location</th><th>From</th></tr>'+(rows.length?rows.map(function(s,i){
+    return '<tr class="s" data-i="'+i+'"><td>'+et(s.started)+'</td><td>'+(s.tag?'<span class="tag">'+esc(s.tag)+'</span>'+(data.labels&&data.labels[s.tag]?'<span class="lbl">'+esc(data.labels[s.tag])+'</span>':''):'<span class="j">anonymous</span>')+'</td><td>'+(s.bot?'<span class="tag" style="background:rgba(143,138,128,.2);color:#B9B3A8">Bot</span>':'<span class="tag" style="background:rgba(80,200,120,.15);color:#7FD89A">Real</span>')+'</td><td>'+dur(s.secs)+'</td><td>'+s.pages+'</td><td>'+esc(s.device)+'</td><td>'+esc(s.place||'Unknown')+'</td><td>'+esc(s.ref||'direct')+'</td></tr><tr hidden id="j'+i+'"><td colspan="8" class="j">'+s.journey.map(function(j){return '<div>'+esc(j.path)+' &middot; '+dur(j.secs)+' &middot; scrolled '+j.scroll+'%'+(j.events&&j.events.length?' &middot; <span class="ev">'+j.events.map(esc).join(', ')+'</span>':'')+'</div>'}).join('')+'</td></tr>';
+  }).join(''):'<tr><td colspan="8" class="empty">Nothing here yet.</td></tr>');
+  [].forEach.call(document.querySelectorAll('tr.s'),function(r){r.onclick=function(){var n=$('j'+r.dataset.i);n.hidden=!n.hidden}});
+  var L=data.labels||{},seen={};data.sessions.forEach(function(s){if(s.tag){var o=seen[s.tag]||(seen[s.tag]={n:0,last:s.started});o.n++;if(s.started>o.last)o.last=s.started}});
+  Object.keys(L).forEach(function(t){if(!seen[t])seen[t]={n:0,last:null}});
+  var tk=Object.keys(seen).sort(function(a,b){return(seen[b].last||'')>(seen[a].last||'')?1:-1});
+  $('tags').innerHTML='<tr><th>Tag</th><th>Who it is for</th><th>Visits</th><th>Last visit (ET)</th><th>Link</th></tr>'+(tk.length?tk.map(function(t){return '<tr><td><span class="tag">'+esc(t)+'</span></td><td><input class="in" data-t="'+esc(t)+'" value="'+esc(L[t]||'')+'" placeholder="Add a name" maxlength="80" style="width:100%"></td><td>'+seen[t].n+'</td><td>'+(seen[t].last?et(seen[t].last):'not opened yet')+'</td><td><button class="cp" data-c="'+esc(t)+'">Copy link</button></td></tr>'}).join(''):'<tr><td colspan="5" class="empty">No tags yet. Create one above.</td></tr>');
+  [].forEach.call(document.querySelectorAll('#tags input[data-t]'),function(i){i.onchange=function(){act({action:'label',tag:i.dataset.t,label:i.value}).then(load)}});
+  [].forEach.call(document.querySelectorAll('#tags button[data-c]'),function(b){b.onclick=function(){copy(BASE+b.dataset.c);b.textContent='Copied';setTimeout(function(){b.textContent='Copy link'},1500)}});
+  $('pages').innerHTML='<tr><th>Page</th><th>Views</th><th>Avg. time</th><th>Avg. scroll</th></tr>'+data.pages.map(function(p){return '<tr><td>'+esc(p.path)+'</td><td>'+p.views+'</td><td>'+dur(p.avg_secs)+'</td><td><span class="bar"><i style="width:'+p.avg_scroll+'%"></i></span> '+p.avg_scroll+'%</td></tr>'}).join('');
+  $('places').innerHTML='<tr><th>Location (approximate)</th><th>Visits</th></tr>'+((data.places||[]).length?data.places.map(function(p){return '<tr><td>'+esc(p.place)+'</td><td>'+p.sessions+'</td></tr>'}).join(''):'<tr><td colspan="2" class="empty">No location data yet.</td></tr>');
+  $('src').innerHTML='<tr><th>Source</th><th>Visits</th></tr>'+data.sources.map(function(p){return '<tr><td>'+esc(p.ref)+'</td><td>'+p.sessions+'</td></tr>'}).join('');
+}
+function act(body){return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({key:key,days:days},body))})}
+function fb(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+function copy(t){try{navigator.clipboard.writeText(t).catch(function(){fb(t)})}catch(e){fb(t)}}
+$('nr').onclick=function(){var c='abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789',t='';for(var i=0;i<4;i++)t+=c[Math.floor(Math.random()*c.length)];$('nt').value=t};
+$('ns').onclick=function(){var t=$('nt').value.replace(/[^a-zA-Z0-9_-]/g,'');if(!t){$('nm').textContent='Enter a tag first (letters and numbers).';return}
+  act({action:'label',tag:t,label:$('nl').value.trim()}).then(function(r){if(!r.ok)throw 0;copy(BASE+t);$('nm').textContent='Copied: '+BASE+t;$('nt').value='';$('nl').value='';load()}).catch(function(){$('nm').textContent='Could not save. Try again.'})};
+$('range').innerHTML=[7,30,90].map(function(n){return '<button data-d="'+n+'"'+(n===days?' class="on"':'')+'>'+n+' days</button>'}).join('');
+$('range').onclick=function(e){var n=e.target.dataset.d;if(!n)return;days=+n;[].forEach.call($('range').children,function(b){b.className=b.dataset.d==n?'on':''});load()};
+$('fAll').onclick=function(){tagOnly=false;$('fAll').className='on';$('fTag').className='';draw()};
+$('fBot').onclick=function(){showBots=!showBots;$('fBot').className=showBots?'on':'';$('fBot').textContent=showBots?'Hide bots':'Show bots';draw()};
+$('fTag').onclick=function(){tagOnly=true;$('fTag').className='on';$('fAll').className='';draw()};
+$('q').oninput=function(){draw()};
+$('go').onclick=function(){key=$('pw').value;load()};$('pw').onkeydown=function(e){if(e.key==='Enter')$('go').onclick()};
+if(key)load();
+setInterval(function(){if(!$('app').hidden&&document.visibilityState==='visible')load()},60000);
+</script></body></html>

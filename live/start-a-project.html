@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a Project | HOWstud.io</title>
+<meta name="description" content="Tell HOWstud.io about your project or challenge. You don&#x27;t need all the answers.">
+<link rel="canonical" href="https://howstud.io/start-a-project">
+<meta property="og:title" content="Start a Project | HOWstud.io">
+<meta property="og:description" content="Tell HOWstud.io about your project or challenge. You don&#x27;t need all the answers.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HOWstud.io">
+<meta property="og:url" content="https://howstud.io/start-a-project">
+<meta property="og:image" content="https://howstud.io/og-image-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Start a Project | HOWstud.io">
+<meta name="twitter:description" content="Tell HOWstud.io about your project or challenge. You don&#x27;t need all the answers.">
+<meta name="twitter:image" content="https://howstud.io/og-image-v2.png">
+<meta name="theme-color" content="#202124">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.hw{container-type:inline-size;background:#F5F1E9;color:#202124;font-family:'Inter Tight','Inter',system-ui,sans-serif;font-size:17px;-webkit-font-smoothing:antialiased;line-height:1.55}
+.hw *,.hw *::before,.hw *::after{box-sizing:border-box}
+.hw h1,.hw h2,.hw h3{font-family:'Inter Tight','Inter',system-ui,sans-serif;margin:0;font-weight:500;letter-spacing:-0.04em;line-height:1}
+.hw p{margin:0}
+.hw a{color:inherit}
+.hw :focus-visible{outline:2px solid #202124;outline-offset:3px;border-radius:4px}
+.hw .dk :focus-visible,.hw .dk:focus-visible{outline-color:#F5F1E9}
+.mono{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:12.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;line-height:1.4}
+.px{padding-left:clamp(20px,4cqw,56px);padding-right:clamp(20px,4cqw,56px)}
+.hdr{position:sticky;top:0;z-index:20;background:#202124;color:#F5F1E9;border-bottom:1px solid rgba(245,241,233,0.14)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.wm{font-size:23px;font-weight:400;letter-spacing:-0.04em;color:#F5F1E9;text-decoration:none;white-space:nowrap}
+.wm img{display:block;height:58px;width:auto}
+.flogo{display:block;height:clamp(56px,6cqw,84px);width:auto}
+.bar-r{display:flex;align-items:center;gap:12px}
+.nav-d{display:flex;align-items:center;gap:clamp(20px,2.6cqw,40px)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;color:#C9C4B9;font-weight:500;font-size:15.5px;text-decoration:none;border-bottom:2px solid transparent;padding-top:2px}
+.lnk:hover{color:#F5F1E9}
+.lnk[aria-current="page"]{color:#F5F1E9;border-bottom-color:#F05A28}
+.mbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid rgba(245,241,233,0.3);border-radius:8px;background:transparent;color:#F5F1E9;cursor:pointer}
+.mpanel{display:flex;flex-direction:column;padding:4px clamp(20px,4cqw,56px) 20px;background:#202124;border-top:1px solid rgba(245,241,233,0.14)}
+.mlnk{display:flex;align-items:baseline;gap:14px;min-height:60px;padding-top:14px;font-size:28px;font-weight:500;letter-spacing:-0.03em;color:#F5F1E9;text-decoration:none;border-bottom:1px solid rgba(245,241,233,0.12)}
+.mlnk:last-child{border-bottom:0}
+.mlnk .mono{color:#B9B3A8;font-size:12px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;background:#F05A28;color:#202124;font-family:inherit;font-weight:600;font-size:16.5px;line-height:1.2;text-decoration:none;border:0;border-radius:8px;cursor:pointer}
+.cta:hover{background:#F7704A}
+.cta[disabled]{cursor:default}
+.formdk{color-scheme:dark}
+.formdk :focus-visible{outline-color:#F5F1E9}
+.formdk .cta-o{box-shadow:inset 0 0 0 1.5px #F5F1E9;color:#F5F1E9}
+.formdk .cta-o:hover{background:#F5F1E9;color:#202124}
+.cta-o{background:transparent;box-shadow:inset 0 0 0 1.5px #202124}
+.cta-o:hover{background:#202124;color:#F5F1E9}
+.flnk{display:inline-flex;align-items:center;min-height:40px;color:#E7E1D4;font-size:16px;text-decoration:none}
+.flnk:hover{color:#F05A28}
+@media (max-width:820px){.fbot{justify-content:center!important;text-align:center}.fbot p{justify-content:center;text-align:center}}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5cqw,88px)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.lab{display:block;margin-bottom:8px;font-weight:600;font-size:16px}
+.opt{font-weight:400;color:#B9B3A8}
+.in{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid rgba(245,241,233,0.4);border-radius:8px;background:#2B2C31;font-family:inherit;font-size:17px;color:#F5F1E9}
+.in:focus-visible{outline:2px solid #F5F1E9;outline-offset:2px}
+.err{display:flex;align-items:flex-start;gap:8px;margin-top:8px;font-size:14px;line-height:1.4;font-weight:500;color:#FF9E96}.err>span[aria-hidden]{flex:none;width:16px;height:16px;margin-top:1px;border-radius:50%;background:#FF9E96;color:#202124;font:700 11px/16px 'JetBrains Mono',monospace;text-align:center}
+.pill{min-height:44px;padding:8px 16px;border:1px solid rgba(245,241,233,0.4);border-radius:8px;font-family:inherit;font-weight:500;font-size:16px;color:#F5F1E9;cursor:pointer}
+.pill[aria-pressed="true"]{color:#202124;border-color:#F05A28}
+.pill:hover{background:#3A3B41!important}
+.pill[aria-pressed="true"]:hover{background:#F05A28!important}
+.fld{margin-top:22px}
+@media (prefers-reduced-motion:no-preference){
+.cta,.pill,.lnk,.flnk{transition:background-color .2s ease,color .2s ease}
+.rise{animation:rise .8s ease both}
+.rise2{animation:rise .8s .14s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@container (max-width:820px){.nav-d{display:none}.mbtn{display:inline-flex}.wm{font-size:21px}.wm img{height:44px}.cta-h{padding:0 14px;font-size:15px;min-height:44px}.split{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:520px){.cta-x{display:none}.cta-h{padding:0 16px!important}}
+@media (prefers-reduced-motion:no-preference){
+.wm img{transition:transform .35s ease,filter .35s ease;animation:sealin 1.8s ease .2s both}
+.wm:hover img{transform:scale(1.06);filter:brightness(1.15)}
+@keyframes sealin{0%{opacity:.35;filter:brightness(.7) saturate(.6);transform:scale(.94)}55%{opacity:1;filter:brightness(1.3) saturate(1.2);transform:scale(1.04)}100%{opacity:1;filter:none;transform:none}}
+}
+
+.dc-if{display:contents}.dc-if[hidden]{display:none}
+[hidden]{display:none!important}
+</style>
+<script src="/config.js?v=e9998675" defer></script>
+<script src="/site.js?v=d40c15fa" defer></script>
+</head>
+<body>
+<div class="hw" style="width:100%">
+
+<header class="hdr dk">
+<div class="bar px">
+<a class="wm" href="/" aria-label="HOWstud.io, home"><img src="/img/logo.png" alt="HOWstud.io"></a>
+<nav class="nav-d" aria-label="Primary">
+<a class="lnk" href="/">Home</a>
+<a class="lnk" href="/work">Work</a>
+<a class="lnk" href="/capabilities">Capabilities</a>
+<a class="lnk" href="/the-how">The HOW</a>
+<a class="lnk" href="/contact">Contact</a>
+</nav>
+<div class="bar-r">
+<a class="cta cta-h" href="/start-a-project" aria-current="page" aria-label="Start a Project" style="white-space:nowrap"><span>Start<span class="cta-x"> a Project</span></span></a>
+<button id="mbtn" class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#F5F1E9" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+</button>
+</div>
+</div>
+<nav id="mnav" hidden class="mpanel" aria-label="Mobile">
+<a class="mlnk" href="/">Home</a>
+<a class="mlnk" href="/work">Work</a>
+<a class="mlnk" href="/capabilities">Capabilities</a>
+<a class="mlnk" href="/the-how">The HOW</a>
+<a class="mlnk" href="/contact">Contact</a>
+<a class="cta" href="/start-a-project" style="margin-top:18px;width:100%">Start a Project</a>
+</nav>
+</header>
+
+<main>
+<section class="px" style="padding-top:clamp(44px,7cqw,104px);padding-bottom:clamp(56px,9cqw,128px)">
+<div class="split" style="align-items:start">
+
+<div>
+<p class="mono rise" style="color:#5E5A55">— Start a Project</p>
+<h1 class="rise" style="margin-top:24px;font-size:clamp(44px,7cqw,108px);letter-spacing:-0.05em;line-height:0.97">Something on your mind?</h1>
+<div class="rise2" style="margin-top:clamp(24px,3cqw,40px);display:grid;gap:22px;max-width:36ch">
+<p style="font-size:clamp(18px,1.6cqw,22px);line-height:1.45;color:#3F3D3A">A business challenge. A website that’s overdue for an update. A process that’s driving everyone crazy. Or an idea you can’t stop thinking about.</p>
+<p style="font-size:clamp(28px,3.2cqw,48px);font-weight:500;letter-spacing:-0.04em;line-height:1.05"><span style="background:linear-gradient(#F05A28,#F05A28) left bottom/100% 3px no-repeat;padding-bottom:5px">We’re listening.</span></p>
+<p style="font-size:17px;color:#5E5A55">Tell us a little about what you’re working on. You don’t need all the answers. That’s what the conversation is for.</p>
+</div>
+</div>
+
+<div class="formdk" aria-live="polite" style="background:#202124;color:#F5F1E9;border:1px solid rgba(245,241,233,0.14);border-radius:12px;box-shadow:0 24px 60px rgba(32,33,36,0.28);padding:clamp(22px,3cqw,40px)">
+
+<div class="dc-if" data-if="isSuccess" hidden>
+<div role="status" style="display:grid;gap:18px;padding:clamp(8px,2cqw,24px) 0">
+<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:8px;background:#F05A28">
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#202124" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13.5l5.5 5.5L21 8"/></svg>
+</span>
+<h2 style="font-size:clamp(34px,3.6cqw,52px);letter-spacing:-0.045em">Got it, <span data-first-name>there</span>.</h2>
+<p style="font-size:19px;max-width:34ch;color:#D9D4C9">A real person reads every one. We’ll get back to you soon.</p>
+</div>
+</div>
+
+<div class="dc-if" data-if="showForm">
+<form novalidate id="inquiry" action="/api/inquiry" method="post">
+<p class="mono" style="color:#B9B3A8;font-size:11.5px"><span aria-hidden="true">*</span> Required</p>
+
+<div class="dc-if" data-if="isError" hidden>
+<div role="alert" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 16px;border-radius:8px;background:rgba(255,158,150,0.12);box-shadow:inset 0 0 0 1px #FF9E96;font-weight:500;font-size:14px;line-height:1.45">
+<p>That didn’t go through. Nothing’s lost, your message is still here. Try again.</p>
+<button class="cta cta-o" type="button" data-retry style="min-height:44px;padding:8px 18px">Retry</button>
+</div>
+</div>
+
+<div class="dc-if" data-if="hasErrors" hidden>
+<div role="alert" style="margin-top:16px;padding:12px 16px;border-radius:8px;background:rgba(255,158,150,0.12);box-shadow:inset 0 0 0 1px #FF9E96;font-weight:500;font-size:14px;line-height:1.45">
+<p>Almost there. Please fix the highlighted fields and send again.</p>
+</div>
+</div>
+
+<div class="fld two" style="margin-top:20px">
+<div>
+<label class="lab" for="f-name">Name <span aria-hidden="true">*</span></label>
+<input class="in" id="f-name" name="name" type="text" autocomplete="name" aria-required="true" aria-invalid="false" aria-describedby="err-name">
+<div class="dc-if" data-if="eName" hidden><p class="err" id="err-name"><span aria-hidden="true">!</span><span data-err="name"></span></p></div>
+</div>
+<div>
+<label class="lab" for="f-email">Email <span aria-hidden="true">*</span></label>
+<input class="in" id="f-email" name="email" type="email" autocomplete="email" aria-required="true" aria-invalid="false" aria-describedby="err-email">
+<div class="dc-if" data-if="eEmail" hidden><p class="err" id="err-email"><span aria-hidden="true">!</span><span data-err="email"></span></p></div>
+</div>
+</div>
+
+<div class="fld">
+<label class="lab" for="f-company">Company <span class="opt">(optional)</span></label>
+<input class="in" id="f-company" name="company" type="text" autocomplete="organization">
+</div>
+
+<fieldset class="fld" style="border:0;margin:22px 0 0;padding:0;min-width:0">
+<legend class="lab" style="padding:0">What do you need? <span class="opt">(optional)</span></legend>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<button class="pill" type="button" aria-pressed="false" data-svc="Website" style="background:#2B2C31">Website</button>
+<button class="pill" type="button" aria-pressed="false" data-svc="Software" style="background:#2B2C31">Software</button>
+<button class="pill" type="button" aria-pressed="false" data-svc="Automation" style="background:#2B2C31">Automation</button>
+<button class="pill" type="button" aria-pressed="false" data-svc="Digital Growth" style="background:#2B2C31">Digital Growth</button>
+<button class="pill" type="button" aria-pressed="false" data-svc="Launch Sprint" style="background:#2B2C31">Launch Sprint</button>
+<button class="pill" type="button" aria-pressed="false" data-svc="Something Else" style="background:#2B2C31">Something Else</button>
+</div>
+</fieldset>
+
+<div class="fld">
+<label class="lab" for="f-msg">Project or challenge <span aria-hidden="true">*</span></label>
+<textarea class="in" id="f-msg" name="message" rows="5" aria-required="true" aria-invalid="false" aria-describedby="err-msg" style="resize:vertical"></textarea>
+<div class="dc-if" data-if="eMsg" hidden><p class="err" id="err-msg"><span aria-hidden="true">!</span><span data-err="msg"></span></p></div>
+</div>
+
+<div class="fld two">
+<div>
+<label class="lab" for="f-budget">Budget range <span class="opt">(optional)</span></label>
+<select class="in" id="f-budget" name="budget">
+<option value="">Prefer not to say</option>
+<option value="a">Under $5k</option>
+<option value="b">$5k to $15k</option>
+<option value="c">$15k to $50k</option>
+<option value="d">$50k and up</option>
+</select>
+</div>
+<div>
+<label class="lab" for="f-time">Ideal timeline <span class="opt">(optional)</span></label>
+<select class="in" id="f-time" name="timeline">
+<option value="">Not sure yet</option>
+<option value="a">As soon as possible</option>
+<option value="b">In 1 to 3 months</option>
+<option value="c">In 3 to 6 months</option>
+<option value="d">Just exploring</option>
+</select>
+</div>
+</div>
+
+<div class="fld">
+<label style="display:flex;align-items:flex-start;gap:12px;font-size:16px;cursor:pointer">
+<input type="checkbox" name="consent" aria-required="true" aria-invalid="false" aria-describedby="err-consent" style="flex:0 0 auto;width:24px;height:24px;margin:1px 0 0;accent-color:#F05A28">
+<span>I agree to be contacted about my project. <span aria-hidden="true">*</span></span>
+</label>
+<div class="dc-if" data-if="eConsent" hidden><p class="err" id="err-consent"><span aria-hidden="true">!</span><span data-err="consent"></span></p></div>
+<p style="margin-top:10px;font-size:15px;color:#B9B3A8">We only use what you send to reply to you. <a href="/privacy" style="color:#F5F1E9;display:inline-flex;align-items:center;min-height:44px">Read the Privacy Policy.</a></p>
+</div>
+
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="f-website">Leave this field empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<div id="turnstile-slot" style="margin-top:22px" hidden></div>
+<div style="margin-top:28px">
+<button class="cta" type="submit" data-submit aria-busy="false" style="width:100%;font-size:18px;min-height:58px">Let’s Figure It Out</button>
+</div>
+</form>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+
+<footer class="dk px" style="background:#202124;color:#F5F1E9;padding-top:clamp(36px,5cqw,72px);padding-bottom:28px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(18px,3cqw,32px)">
+<a class="flnk" href="/">Home</a>
+<a class="flnk" href="/work">Work</a>
+<a class="flnk" href="/capabilities">Capabilities</a>
+<a class="flnk" href="/the-how">The HOW</a>
+<a class="flnk" href="/contact">Contact</a>
+</nav>
+<div style="margin-top:clamp(20px,2.6cqw,32px);text-align:center">
+<img class="flogo" src="/img/logo.png" alt="HOWstud.io" style="margin-left:auto;margin-right:auto">
+<p style="margin-top:18px;font-size:19px">Built for the work behind the work.</p>
+<p style="margin-top:8px;font-size:16.5px;color:#B9B3A8">Creative thinking. Practical technology. Better ways of working.</p>
+</div>
+</div>
+<div class="mono fbot" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(32px,4.4cqw,56px);padding-top:20px;border-top:1px solid rgba(245,241,233,0.14);color:#B9B3A8;font-size:11.5px">
+<p>© 2026 HOWstud.io. All rights reserved.</p>
+<p style="display:flex;flex-wrap:wrap;gap:0 18px"><a href="tel:+16464705610" style="display:inline-flex;align-items:center;min-height:44px">(646) 470-5610</a><a href="mailto:hello@howstud.io" style="display:inline-flex;align-items:center;min-height:44px;text-transform:none">hello@howstud.io</a><a href="/privacy" style="display:inline-flex;align-items:center;min-height:44px">Privacy Policy</a><a href="/terms" style="display:inline-flex;align-items:center;min-height:44px">Terms</a></p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

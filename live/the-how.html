@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The HOW | HOWstud.io</title>
+<meta name="description" content="The HOW is HOWstud.io&#x27;s method: discover, design, build, then operate and evolve.">
+<link rel="canonical" href="https://howstud.io/the-how">
+<meta property="og:title" content="The HOW | HOWstud.io">
+<meta property="og:description" content="The HOW is HOWstud.io&#x27;s method: discover, design, build, then operate and evolve.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HOWstud.io">
+<meta property="og:url" content="https://howstud.io/the-how">
+<meta property="og:image" content="https://howstud.io/og-image-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The HOW | HOWstud.io">
+<meta name="twitter:description" content="The HOW is HOWstud.io&#x27;s method: discover, design, build, then operate and evolve.">
+<meta name="twitter:image" content="https://howstud.io/og-image-v2.png">
+<meta name="theme-color" content="#202124">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.hw{container-type:inline-size;background:#F5F1E9;color:#202124;font-family:'Inter Tight','Inter',system-ui,sans-serif;font-size:17px;-webkit-font-smoothing:antialiased;line-height:1.55}
+.hw *,.hw *::before,.hw *::after{box-sizing:border-box}
+.hw h1,.hw h2,.hw h3{font-family:'Inter Tight','Inter',system-ui,sans-serif;margin:0;font-weight:500;letter-spacing:-0.04em;line-height:1}
+.hw p{margin:0}
+.hw a{color:inherit}
+.hw :focus-visible{outline:2px solid #202124;outline-offset:3px;border-radius:4px}
+.hw .dk :focus-visible,.hw .dk:focus-visible{outline-color:#F5F1E9}
+.mono{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:12.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;line-height:1.4}
+.px{padding-left:clamp(20px,4cqw,56px);padding-right:clamp(20px,4cqw,56px)}
+.hdr{position:sticky;top:0;z-index:20;background:#202124;color:#F5F1E9;border-bottom:1px solid rgba(245,241,233,0.14)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+.wm{font-size:23px;font-weight:400;letter-spacing:-0.04em;color:#F5F1E9;text-decoration:none;white-space:nowrap}
+.wm img{display:block;height:58px;width:auto}
+.flogo{display:block;height:clamp(56px,6cqw,84px);width:auto}
+.bar-r{display:flex;align-items:center;gap:12px}
+.nav-d{display:flex;align-items:center;gap:clamp(20px,2.6cqw,40px)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;color:#C9C4B9;font-weight:500;font-size:15.5px;text-decoration:none;border-bottom:2px solid transparent;padding-top:2px}
+.lnk:hover{color:#F5F1E9}
+.lnk[aria-current="page"]{color:#F5F1E9;border-bottom-color:#F05A28}
+.mbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid rgba(245,241,233,0.3);border-radius:8px;background:transparent;color:#F5F1E9;cursor:pointer}
+.mpanel{display:flex;flex-direction:column;padding:4px clamp(20px,4cqw,56px) 20px;background:#202124;border-top:1px solid rgba(245,241,233,0.14)}
+.mlnk{display:flex;align-items:baseline;gap:14px;min-height:60px;padding-top:14px;font-size:28px;font-weight:500;letter-spacing:-0.03em;color:#F5F1E9;text-decoration:none;border-bottom:1px solid rgba(245,241,233,0.12)}
+.mlnk:last-child{border-bottom:0}
+.mlnk .mono{color:#B9B3A8;font-size:12px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;background:#F05A28;color:#202124;font-family:inherit;font-weight:600;font-size:16.5px;line-height:1.2;text-decoration:none;border:0;border-radius:8px;cursor:pointer}
+.cta:hover{background:#F7704A}
+.flnk{display:inline-flex;align-items:center;min-height:40px;color:#E7E1D4;font-size:16px;text-decoration:none}
+.flnk:hover{color:#F05A28}
+@media (max-width:820px){.fbot{justify-content:center!important;text-align:center}.fbot p{justify-content:center;text-align:center}}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5cqw,88px)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(245,241,233,0.18);border:1px solid rgba(245,241,233,0.18)}
+.step{background:#202124;color:#F5F1E9;padding:clamp(22px,2.4cqw,36px);min-height:clamp(300px,26cqw,400px);display:flex;flex-direction:column;justify-content:flex-start;gap:36px}
+.step:hover{background:#2B2C31}
+.step:hover .bar-a{width:100%}
+.bar-a{display:block;flex:0 0 auto;height:2px;width:28px;background:#F05A28;margin-bottom:22px}
+.goalrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5cqw,88px);align-items:center}
+.pair{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(22px,2.6cqw,36px);align-items:center;justify-items:center;text-align:center}
+.fives{display:grid;gap:clamp(10px,1.2cqw,16px)}
+@media (prefers-reduced-motion:no-preference){
+.cta,.lnk,.step,.flnk{transition:background-color .2s ease,color .2s ease}
+.bar-a{transition:width .35s ease}
+.rise{animation:rise .8s ease both}
+.rise2{animation:rise .8s .14s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@container (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:820px){.nav-d{display:none}.mbtn{display:inline-flex}.wm{font-size:21px}.wm img{height:44px}.cta-h{padding:0 14px;font-size:15px;min-height:44px}.split,.pair,.goalrow{grid-template-columns:minmax(0,1fr)}.step{min-height:0}}
+@container (max-width:640px){.g4{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:520px){.cta-x{display:none}.cta-h{padding:0 16px!important}}
+.five{background:#F5F1E9;color:#202124;border-radius:10px;transition:background-color .2s ease}
+.five .num{display:block;margin-top:6px;font-size:clamp(56px,7cqw,108px);font-weight:500;letter-spacing:-0.06em;line-height:0.9;color:#F05A28}
+.five h3{font-size:clamp(26px,2.9cqw,44px);letter-spacing:-0.04em;line-height:1.05}
+.five .fa{display:block;margin-top:12px;font-size:clamp(17px,1.5cqw,21px);color:#3F3D3A;max-width:44ch}
+.five .fd{overflow:hidden;min-height:0;margin:0 clamp(20px,3cqw,44px)}
+.five .fi{padding:20px 0 clamp(24px,3cqw,40px) calc(clamp(96px,11cqw,170px) + clamp(12px,3cqw,48px));border-top:2px solid #F05A28}
+.five .fi p:last-child{margin-top:10px;font-size:clamp(17px,1.5cqw,20px);line-height:1.5;color:#3F3D3A;max-width:58ch}
+@container (max-width:820px){.five .fi{padding-left:0}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.step .bar-a{animation:stepbar linear both;animation-timeline:view();animation-range:entry 15% cover 45%}
+@keyframes stepbar{from{width:28px}to{width:100%}}}}
+.five{cursor:default}
+.five:hover,.five:focus-visible,.five:focus-within{background:#FFFFFF}
+.five:focus-visible{outline:2px solid #F05A28;outline-offset:2px}
+.five .fs{display:grid;grid-template-columns:clamp(96px,11cqw,170px) minmax(0,1fr);gap:clamp(12px,3cqw,48px);align-items:start;padding:clamp(22px,2.6cqw,38px) clamp(20px,3cqw,44px)}
+.five .fx{display:grid;grid-template-rows:0fr;opacity:0}
+.five:hover .fx,.five:focus .fx,.five:focus-within .fx{grid-template-rows:1fr;opacity:1}
+@media (prefers-reduced-motion:no-preference){.five .fx{transition:grid-template-rows .35s ease,opacity .3s ease}}
+@media (hover:none){.five .fx{grid-template-rows:1fr;opacity:1}}
+@container (max-width:820px){.five .fx{grid-template-rows:1fr;opacity:1}.five .fs{grid-template-columns:auto minmax(0,1fr)}}
+.sv{flex:0 0 auto;opacity:.9}
+.five .rv{flex:0 0 auto;margin-top:6px}
+.five .fil{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:clamp(16px,3cqw,44px);align-items:flex-start;justify-content:space-between}
+.five .fil>div{min-width:0}
+@container (max-width:820px){.five .rv{display:none}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.step .dr{stroke-dasharray:100;animation:drw linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.step .bk{animation:bkd linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.step .b3{animation-range:entry 20% cover 50%}
+@keyframes drw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes bkd{from{transform:translateY(-14px);opacity:0}to{transform:none;opacity:1}}}}
+@media (prefers-reduced-motion:no-preference){
+.wm img{transition:transform .35s ease,filter .35s ease;animation:sealin 1.8s ease .2s both}
+.wm:hover img{transform:scale(1.06);filter:brightness(1.15)}
+@keyframes sealin{0%{opacity:.35;filter:brightness(.7) saturate(.6);transform:scale(.94)}55%{opacity:1;filter:brightness(1.3) saturate(1.2);transform:scale(1.04)}100%{opacity:1;filter:none;transform:none}}
+}
+
+.dc-if{display:contents}.dc-if[hidden]{display:none}
+[hidden]{display:none!important}
+</style>
+<script src="/config.js?v=e9998675" defer></script>
+<script src="/site.js?v=d40c15fa" defer></script>
+</head>
+<body>
+<div class="hw" style="width:100%">
+
+<header class="hdr dk">
+<div class="bar px">
+<a class="wm" href="/" aria-label="HOWstud.io, home"><img src="/img/logo.png" alt="HOWstud.io"></a>
+<nav class="nav-d" aria-label="Primary">
+<a class="lnk" href="/">Home</a>
+<a class="lnk" href="/work">Work</a>
+<a class="lnk" href="/capabilities">Capabilities</a>
+<a class="lnk" href="/the-how" aria-current="page">The HOW</a>
+<a class="lnk" href="/contact">Contact</a>
+</nav>
+<div class="bar-r">
+<a class="cta cta-h" href="/start-a-project" aria-label="Start a Project" style="white-space:nowrap"><span>Start<span class="cta-x"> a Project</span></span></a>
+<button id="mbtn" class="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#F5F1E9" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
+</button>
+</div>
+</div>
+<nav id="mnav" hidden class="mpanel" aria-label="Mobile">
+<a class="mlnk" href="/">Home</a>
+<a class="mlnk" href="/work">Work</a>
+<a class="mlnk" href="/capabilities">Capabilities</a>
+<a class="mlnk" href="/the-how" aria-current="page">The HOW</a>
+<a class="mlnk" href="/contact">Contact</a>
+<a class="cta" href="/start-a-project" style="margin-top:18px;width:100%">Start a Project</a>
+</nav>
+</header>
+
+<main>
+
+<section class="px" style="padding-top:clamp(44px,7cqw,104px);padding-bottom:clamp(40px,6cqw,88px)">
+<p class="mono rise" style="color:#5E5A55">— The HOW</p>
+<h1 class="rise" style="margin-top:24px;font-size:clamp(46px,8.6cqw,128px);letter-spacing:-0.05em;line-height:0.96;max-width:11ch">There’s a method to our madness.</h1>
+<div class="split rise2" style="margin-top:clamp(28px,3.6cqw,52px);align-items:start">
+<p style="font-size:clamp(26px,3cqw,44px);font-weight:500;letter-spacing:-0.035em;line-height:1.08"><span style="background:linear-gradient(#F05A28,#F05A28) left bottom/100% 3px no-repeat;padding-bottom:5px">And yes, it’s called the HOW.</span></p>
+<p style="font-size:clamp(19px,1.8cqw,24px);line-height:1.4;color:#3F3D3A;max-width:34ch">We believe good technology starts with understanding people and the problems they’re trying to solve.</p>
+</div>
+</section>
+
+<section class="px" style="padding-bottom:clamp(56px,9cqw,128px)">
+<div class="g4">
+<article class="step">
+<div style="display:flex;align-items:flex-start;justify-content:space-between"><p class="mono" style="color:#B9B3A8">Step</p><svg class="sv" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#F5F1E9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="dr" pathLength="100" d="M19 21c0-5 4-8 9-8s9 3 9 8c0 6-9 6-9 12"></path><circle cx="28" cy="42" r="1.8" fill="#F05A28" stroke="none"></circle></svg></div>
+<div>
+<p style="font-size:clamp(64px,7.4cqw,112px);font-weight:500;letter-spacing:-0.06em;line-height:0.9;color:#F5F1E9">01</p>
+<span class="bar-a" aria-hidden="true" style="margin-top:22px"></span>
+<h2 style="font-size:clamp(25px,2.4cqw,35px);letter-spacing:-0.035em">Discover</h2>
+<p style="margin-top:12px;font-size:16.5px;color:#D9D4C9">We listen, investigate, challenge assumptions, and get to the root of the problem.</p>
+</div>
+</article>
+<article class="step">
+<div style="display:flex;align-items:flex-start;justify-content:space-between"><p class="mono" style="color:#B9B3A8">Step</p><svg class="sv" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#F5F1E9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="40" height="40" rx="3" stroke-opacity=".35" stroke-dasharray="2 4"></rect><path class="dr" pathLength="100" d="M12 38c6-14 12 4 18-10s10 2 14-10" stroke="#F05A28"></path><path d="M28 8v40M8 28h40" stroke-opacity=".25"></path></svg></div>
+<div>
+<p style="font-size:clamp(64px,7.4cqw,112px);font-weight:500;letter-spacing:-0.06em;line-height:0.9;color:#F5F1E9">02</p>
+<span class="bar-a" aria-hidden="true" style="margin-top:22px"></span>
+<h2 style="font-size:clamp(25px,2.4cqw,35px);letter-spacing:-0.035em">Design</h2>
+<p style="margin-top:12px;font-size:16.5px;color:#D9D4C9">We turn what we’ve learned into a clear plan, thoughtful experience, and practical solution.</p>
+</div>
+</article>
+<article class="step">
+<div style="display:flex;align-items:flex-start;justify-content:space-between"><p class="mono" style="color:#B9B3A8">Step</p><svg class="sv" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#F5F1E9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="bk b1" x="9" y="35" width="16" height="12" rx="2"></rect><rect class="bk b2" x="31" y="35" width="16" height="12" rx="2"></rect><rect class="bk b3" x="20" y="19" width="16" height="12" rx="2" stroke="#F05A28"></rect></svg></div>
+<div>
+<p style="font-size:clamp(64px,7.4cqw,112px);font-weight:500;letter-spacing:-0.06em;line-height:0.9;color:#F5F1E9">03</p>
+<span class="bar-a" aria-hidden="true" style="margin-top:22px"></span>
+<h2 style="font-size:clamp(25px,2.4cqw,35px);letter-spacing:-0.035em">Build</h2>
+<p style="margin-top:12px;font-size:16.5px;color:#D9D4C9">We bring the solution to life, test it, refine it, and prepare it for the real world.</p>
+</div>
+</article>
+<article class="step">
+<div style="display:flex;align-items:flex-start;justify-content:space-between"><p class="mono" style="color:#B9B3A8">Step</p><svg class="sv" width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="#F5F1E9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="dr" pathLength="100" d="M44 24a16 16 0 1 0 -3 14"></path><path d="M45 15v10h-10"></path><path d="M20 34l5-6 4 3 7-9" stroke="#F05A28"></path></svg></div>
+<div>
+<p style="font-size:clamp(64px,7.4cqw,112px);font-weight:500;letter-spacing:-0.06em;line-height:0.9;color:#F05A28">04</p>
+<span class="bar-a" aria-hidden="true" style="margin-top:22px"></span>
+<h2 style="font-size:clamp(25px,2.4cqw,35px);letter-spacing:-0.035em">Operate &amp; Evolve</h2>
+<p style="margin-top:12px;font-size:16.5px;color:#D9D4C9">We stay after launch. We watch how it’s used, fix what’s not working, and keep improving what matters.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section class="dk" style="background:#202124;color:#F5F1E9;position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:0;bottom:0;background-image:linear-gradient(rgba(245,241,233,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(245,241,233,0.05) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)"></div>
+<div class="px" style="position:relative;padding-top:clamp(56px,9cqw,128px);padding-bottom:clamp(56px,9cqw,128px)">
+<div class="split" style="align-items:center;text-align:center">
+<div>
+<p class="mono" style="color: #B9B3A8; text-transform: none; letter-spacing: 0.1em; text-align: start">— THE FIVE HOWs</p>
+<h2 style="margin-top: 22px; font-size: clamp(40px,5.8cqw,88px); letter-spacing: -0.05em; line-height: 0.98; text-align: start">Five questions. <span style="color:#F05A28">One way of thinking.</span></h2>
+</div>
+<div>
+<p style="font-size:clamp(19px,1.8cqw,24px);line-height:1.4;color:#D9D4C9;max-width:34ch;margin-left:auto;margin-right:auto">Not a checklist. The questions that guide what we build, how we build it, and how we make it better.</p>
+<p style="display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-top:clamp(22px,2.6cqw,36px);padding-left:14px;border-left:2px solid #F05A28;font-size:15.5px;color:#B9B3A8"><strong style="font-weight:600;color:#F5F1E9;font-size:19px;letter-spacing:-0.02em">HOW</strong><span style="font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:14px">/haʊ/</span><em style="font-style:italic">noun · philosophy</em></p>
+</div>
+</div>
+<div class="fives" style="margin-top:clamp(36px,5cqw,72px)">
+<div class="five" tabindex="0">
+<div class="fs"><span class="fn"><span class="mono" style="color:#5E5A55;display:block">HOW</span><span class="num">01</span></span><span class="fq"><h3>How does this help real people?</h3><span class="fa">If we can’t say it in one sentence, we’re not ready to build.</span></span></div>
+<div class="fx"><div class="fd"><div class="fi"><div class="fil"><svg class="rv" width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="#202124" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="22" r="2" fill="#202124" stroke="none"></circle><circle cx="30" cy="52" r="2" fill="#202124" stroke="none"></circle><circle cx="44" cy="16" r="2" fill="#202124" stroke="none"></circle><circle cx="52" cy="60" r="2" fill="#202124" stroke="none"></circle><path d="M14 22L56 44M30 52L56 44M44 16L56 44M52 60L56 44" stroke-opacity=".3"></path><path d="M56 44H100" stroke="#F05A28" stroke-width="2.4"></path><circle cx="104" cy="36" r="4"></circle><path d="M96 56c0-6 4-9 8-9s8 3 8 9"></path></svg><div><p class="mono" style="color:#5E5A55">In practice</p><p>Before any build we write one sentence: who this helps and how their day gets easier. If it takes a paragraph, we keep asking until it doesn’t. Every feature has to trace back to that sentence. The ones that don’t get cut.</p></div></div></div></div></div>
+</div>
+<div class="five" tabindex="0">
+<div class="fs"><span class="fn"><span class="mono" style="color:#5E5A55;display:block">HOW</span><span class="num">02</span></span><span class="fq"><h3>How do we ship it faster?</h3><span class="fa">Speed isn’t reckless. It’s ruthless prioritization.</span></span></div>
+<div class="fx"><div class="fd"><div class="fi"><div class="fil"><svg class="rv" width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="#202124" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="22" width="84" height="8" rx="4" stroke-opacity=".3"></rect><rect x="8" y="42" width="34" height="8" rx="4" fill="#202124"></rect><path d="M92 20v36" stroke="#F05A28" stroke-width="2"></path><path d="M92 20h16l-4 5 4 5H92" fill="#F05A28" stroke="#F05A28"></path></svg><div><p class="mono" style="color:#5E5A55">In practice</p><p>We lock scope early and cut it to what matters most. For clearly scoped projects, that can mean shipping in about four weeks. We separate what has to work on day one from what can wait, and we launch the first so you can use it while we improve the rest.</p></div></div></div></div></div>
+</div>
+<div class="five" tabindex="0">
+<div class="fs"><span class="fn"><span class="mono" style="color:#5E5A55;display:block">HOW</span><span class="num">03</span></span><span class="fq"><h3>How do we keep making it better?</h3><span class="fa">Every project teaches us something.</span></span></div>
+<div class="fx"><div class="fd"><div class="fi"><div class="fil"><svg class="rv" width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="#202124" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="30" width="44" height="34" rx="4" stroke-opacity=".35"></rect><rect x="38" y="16" width="44" height="34" rx="4" fill="#F5F1E9" stroke="#F05A28"></rect><path d="M50 34l7 7 13-14" stroke="#202124"></path></svg><div><p class="mono" style="color:#5E5A55">In practice</p><p>Each project ends with a short write-up: what worked, what didn’t, what we’d change. The fixes go into our templates and checklists, so the next project starts further ahead. Yours included.</p></div></div></div></div></div>
+</div>
+<div class="five" tabindex="0">
+<div class="fs"><span class="fn"><span class="mono" style="color:#5E5A55;display:block">HOW</span><span class="num">04</span></span><span class="fq"><h3>How do we build it to scale?</h3><span class="fa">Smart architecture that doesn’t break when you grow.</span></span></div>
+<div class="fx"><div class="fd"><div class="fi"><div class="fil"><svg class="rv" width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="#202124" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="30" y="58" width="60" height="12" rx="2"></rect><rect x="38" y="40" width="44" height="12" rx="2"></rect><rect x="46" y="22" width="28" height="12" rx="2" stroke="#F05A28"></rect><path d="M60 8v8M56 12l4-4 4 4" stroke="#F05A28"></path></svg><div><p class="mono" style="color:#5E5A55">In practice</p><p>We choose proven parts and keep the structure simple, so adding users, locations, or features doesn’t mean rebuilding. We don’t build for traffic you don’t have. We build so you never have to start over.</p></div></div></div></div></div>
+</div>
+<div class="five" tabindex="0">
+<div class="fs"><span class="fn"><span class="mono" style="color:#5E5A55;display:block">HOW</span><span class="num">05</span></span><span class="fq"><h3>How do we know it’s working?</h3><span class="fa">Metrics that matter, not vanity analytics.</span></span></div>
+<div class="fx"><div class="fd"><div class="fi"><div class="fil"><svg class="rv" width="120" height="84" viewBox="0 0 120 84" fill="none" stroke="#202124" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 66L34 48l20 8 28-30 22 6" stroke="#F05A28" stroke-width="2.2"></path><path d="M8 74h104M8 74V10" stroke-opacity=".3"></path><path d="M92 14l6 6 10-12" stroke="#202124"></path></svg><div><p class="mono" style="color:#5E5A55">In practice</p><p>Before we build, we agree on what working means: calls booked, hours saved, errors avoided. Then we measure that, not page views. If a number doesn’t move, we say so and change the work.</p></div></div></div></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="px" style="padding-top:clamp(56px,9cqw,128px);padding-bottom:clamp(56px,9cqw,128px)">
+<div class="goalrow">
+<p style="font-size: clamp(24px,3.4cqw,52px); font-weight: 500; letter-spacing: -0.045em; line-height: 1.05; max-width: 26ch; text-align: start">The goal isn’t to make technology more complicated. It’s to make running your business <span style="color:#F05A28">less complicated.</span></p>
+<div class="pair">
+<p style="font-size:clamp(26px,2.6cqw,38px);font-weight:500;letter-spacing:-0.035em;line-height:1.1"><span style="color:#5E5A55">Bring us your what-ifs.</span><br>We’ll figure out the HOW.</p>
+<a class="cta" href="/start-a-project">Start a Project<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#202124" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11M9 3.5L13.5 8 9 12.5"></path></svg></a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="dk px" style="background:#202124;color:#F5F1E9;border-top:1px solid rgba(245,241,233,0.14);padding-top:clamp(36px,5cqw,72px);padding-bottom:28px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center">
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(18px,3cqw,32px)">
+<a class="flnk" href="/">Home</a>
+<a class="flnk" href="/work">Work</a>
+<a class="flnk" href="/capabilities">Capabilities</a>
+<a class="flnk" href="/the-how">The HOW</a>
+<a class="flnk" href="/contact">Contact</a>
+</nav>
+<div style="margin-top:clamp(20px,2.6cqw,32px);text-align:center">
+<img class="flogo" src="/img/logo.png" alt="HOWstud.io" style="margin-left:auto;margin-right:auto">
+<p style="margin-top:18px;font-size:19px">Built for the work behind the work.</p>
+<p style="margin-top:8px;font-size:16.5px;color:#B9B3A8">Creative thinking. Practical technology. Better ways of working.</p>
+</div>
+</div>
+<div class="mono fbot" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(32px,4.4cqw,56px);padding-top:20px;border-top:1px solid rgba(245,241,233,0.14);color:#B9B3A8;font-size:11.5px">
+<p>© 2026 HOWstud.io. All rights reserved.</p>
+<p style="display:flex;flex-wrap:wrap;gap:0 18px"><a href="tel:+16464705610" style="display:inline-flex;align-items:center;min-height:44px">(646) 470-5610</a><a href="mailto:hello@howstud.io" style="display:inline-flex;align-items:center;min-height:44px;text-transform:none">hello@howstud.io</a><a href="/privacy" style="display:inline-flex;align-items:center;min-height:44px">Privacy Policy</a><a href="/terms" style="display:inline-flex;align-items:center;min-height:44px">Terms</a></p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
