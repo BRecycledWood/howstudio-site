@@ -51,6 +51,6 @@ Source for the live site at howstud.io. Hosted on Hostinger. DNS via Cloudflare.
                         ## Notes
 
                         - Single-file site — no build step, no dependencies, no Node
-                        - Fonts loaded via Google Fonts CDN (Inter + JetBrains Mono)
+                        - Fonts served locally via fonts/fonts.css. Deploy the fonts/ directory alongside the HTML for either document root.
                         - All animations respect prefers-reduced-motion
                         - Fully responsive down to 860px breakpoint
