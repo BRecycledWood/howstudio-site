@@ -162,7 +162,10 @@ function render(focus = false) {
       const email = new FormData(form).get('email').trim();
       location.href = 'mailto:' + encodeURIComponent(email) + '?subject=' +
         encodeURIComponent('Two Week Vacation Test results') + '&body=' + encodeURIComponent(emailSummary(results));
-    } else move(state.step + 1);
+    } else {
+      if (state.step === questions.length) document.dispatchEvent(new Event('howstudio-assessment-complete'));
+      move(state.step + 1);
+    }
   });
 }
 

@@ -87,3 +87,5 @@ legend { padding: 0; margin-block-end: .65rem; font-size: 1.35rem; font-weight: 
   .wrap { width: 100%; }
   .results dl, .results li { break-inside: avoid; }
 }
+
+.honeypot { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
